@@ -73,9 +73,10 @@ npm test
 
 ## GitHub Pages 배포와 색인 제외 확인
 
-1. 저장소를 **Private**으로 유지합니다. 비공개 저장소에서 GitHub Pages를 사용할 수 있는 요금제와 조직 정책인지 확인합니다.
-2. **Settings → Pages → Build and deployment → Source**에서 **GitHub Actions**를 선택합니다.
-3. PR을 `main`에 병합하면 `.github/workflows/deploy.yml`이 프로덕션 빌드를 만들어 GitHub Pages에 배포합니다. Pages 설정과 Actions 실행 결과에 따라 실제 주소를 확인할 수 있습니다.
+이 저장소와 GitHub Pages 사이트는 공개입니다. 배포에 포함된 샘플 글과 이미지도 공개됩니다.
+
+1. **Settings → Pages → Build and deployment → Source**에서 **GitHub Actions**를 선택합니다.
+2. PR을 `main`에 병합하면 `.github/workflows/deploy.yml`이 프로덕션 빌드를 만들어 GitHub Pages에 배포합니다. Pages 설정과 Actions 실행 결과에 따라 실제 주소를 확인할 수 있습니다.
 
 예상 주소는 [https://bookdumunhak.github.io/bookdunaver/](https://bookdumunhak.github.io/bookdunaver/)입니다. 블로그 홈은 `#/blog`, 게시물은 `#/blog/post/…`를 사용합니다. 이 경로를 새로고침하면 GitHub Pages가 같은 앱 HTML을 반환하고 브라우저가 해당 화면을 복원합니다. 브라우저에서 작성한 원고 링크는 해당 데이터가 있는 브라우저에서 열립니다.
 
